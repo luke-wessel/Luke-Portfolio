@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asteroids Game | Luke Wessel</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../styles.css" />
+
+  <style>
+    .case-hero{padding-top:90px}
+    .back-link{display:inline-block;margin-bottom:35px;color:#8fdfff}
+    .case-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:34px}
+    .case-card{padding:28px;border:1px solid var(--line);border-radius:22px;background:rgba(255,255,255,.025)}
+    .case-card h3{font-size:1.25rem}
+    .case-card ul{padding-left:18px;color:var(--muted)}
+    .case-summary{max-width:800px;color:var(--muted);font-size:1.08rem}
+    @media(max-width:760px){.case-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+
+<body>
+
+<div class="background-grid"></div>
+
+<main>
+
+<section class="section case-hero">
+
+<a class="back-link" href="../index.html#portfolio">← Back to portfolio</a>
+
+<p class="eyebrow">SOFTWARE DEVELOPMENT CASE STUDY</p>
+
+<h1 style="font-size:clamp(3rem,8vw,6.5rem)">
+Asteroids Game
+</h1>
+
+<p class="case-summary">
+A Java desktop game inspired by the classic Asteroids arcade game featuring
+object-oriented programming, collision detection, player movement, projectile
+physics, score tracking, and persistent high-score storage.
+</p>
+
+<div class="tech-row">
+<span>Java</span>
+<span>Object-Oriented Programming</span>
+<span>Java Swing</span>
+<span>Collision Detection</span>
+<span>Game Development</span>
+</div>
+
+</section>
+
+
+<section class="section">
+
+<div class="photo-gallery">
+
+<img
+src="../assets/images/asteroids/asteroids-game-play.png"
+alt="Asteroids Gameplay"
+class="gallery-hero">
+
+<div class="gallery-grid">
+
+<img
+src="../assets/images/asteroids/asteroids-game-over.png"
+alt="Game Over">
+
+<img
+src="../assets/images/asteroids/asteroids-game-play.png"
+alt="Gameplay Screenshot">
+
+</div>
+
+</div>
+
+
+<div class="case-grid">
+
+<article class="case-card">
+
+<h3>Project Overview</h3>
+
+<p>
+I developed a playable Asteroids-style arcade game in Java using
+object-oriented programming principles. The game features player-controlled
+movement, projectile shooting, asteroid spawning, collision detection,
+multiple lives, score tracking, and a persistent high-score system.
+</p>
+
+</article>
+
+
+<article class="case-card">
+
+<h3>Core Features</h3>
+
+<ul>
+<li>Player movement and rotation</li>
+<li>Projectile shooting mechanics</li>
+<li>Random asteroid spawning</li>
+<li>Collision detection</li>
+<li>Score tracking</li>
+<li>Multiple lives</li>
+<li>Persistent high-score system</li>
+<li>Game Over screen</li>
+</ul>
+
+</article>
+
+
+<article class="case-card">
+
+<h3>Engineering Challenge</h3>
+
+<p>
+One of the biggest challenges was managing multiple moving objects while
+maintaining responsive gameplay. I implemented collision detection between
+the ship, bullets, and asteroids while updating movement, scoring,
+and object spawning in real time through a continuous game loop.
+</p>
+
+</article>
+
+
+<article class="case-card">
+
+<h3>What I Learned</h3>
+
+<ul>
+<li>Object-oriented software design</li>
+<li>Java graphics programming</li>
+<li>Game loop architecture</li>
+<li>Collision detection algorithms</li>
+<li>Event-driven programming</li>
+<li>Managing multiple interacting objects</li>
+<li>Debugging large Java programs</li>
+</ul>
+
+</article>
+
+
+<article class="case-card">
+
+<h3>Future Improvements</h3>
+
+<ul>
+<li>Add sound effects and background music</li>
+<li>Create explosion animations</li>
+<li>Add multiple asteroid sizes</li>
+<li>Implement enemy UFOs</li>
+<li>Create power-ups and upgrades</li>
+<li>Add difficulty progression</li>
+<li>Publish the source code on GitHub</li>
+</ul>
+
+</article>
+
+
+<article class="case-card">
+
+<h3>Project Status</h3>
+
+<p>
+Fully playable prototype completed. Additional visual effects,
+audio, and gameplay improvements are planned before the final version
+is published on GitHub.
+</p>
+
+</article>
+
+</div>
+
+</section>
+
+</main>
+
+</body>
+
+</html>
