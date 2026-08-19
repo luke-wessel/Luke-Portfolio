@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Bid Intelligence — an in-development competitive bid analytics platform by Luke Wessel."
+    >
+
+    <title>Bid Intelligence | Luke Wessel</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="bid-case-study">
+
+    <div class="background-grid" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <a class="brand" href="../index.html" aria-label="Luke Wessel homepage">
+            <span class="brand-mark">LW</span>
+            <span>Luke Wessel</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="../index.html#portfolio">← Back to Portfolio</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="section project-case-hero">
+
+            <p class="eyebrow">SOFTWARE • DATA ANALYSIS • PREDICTIVE MODELING</p>
+
+            <h1>Bid Intelligence</h1>
+
+            <p class="project-lead">
+                An in-development competitive bid analytics platform designed
+                to explore whether historical construction bidding data can be
+                used to model competitor pricing behavior and generate
+                testable pre-bid estimates.
+            </p>
+
+            <div class="project-topline">
+                <span>React</span>
+                <span>JavaScript</span>
+                <span>Data Analysis</span>
+                <span>Backtesting</span>
+            </div>
+
+        </section>
+
+
+        <!-- OVERVIEW -->
+        <section class="section">
+
+            <p class="eyebrow">PROJECT OVERVIEW</p>
+
+            <h2>Turning historical bid results into usable intelligence.</h2>
+
+            <p>
+                Bid Intelligence began with historical construction bid data
+                containing project estimates, participating contractors, and
+                submitted bid amounts.
+            </p>
+
+            <p>
+                I am developing the application to organize that information,
+                analyze historical competitive behavior, and test different
+                approaches for estimating where future competitor bids may
+                fall.
+            </p>
+
+            <p>
+                The project is currently an experimental engineering platform,
+                not a production forecasting system. Prediction results are
+                preliminary and are expected to change as the model is refined
+                and additional historical and live bid data becomes available.
+            </p>
+
+        </section>
+
+
+        <!-- DASHBOARD -->
+        <section class="section">
+
+            <p class="eyebrow">APPLICATION INTERFACE</p>
+
+            <h2>Bid Intelligence dashboard</h2>
+
+            <p>
+                I built the application interface in React to provide a central
+                workspace for historical bids, competitors, analytics, and
+                future prediction workflows.
+            </p>
+
+            <p>
+                The dashboard shown below is part of the application prototype.
+                Some dashboard metrics are demonstration data used while the
+                analytical portions of the system are being developed.
+            </p>
+
+            <div class="case-study-image">
+                <img
+                    src="../assets/images/bid-intelligence/dashboard.png"
+                    alt="Bid Intelligence React application dashboard"
+                >
+            </div>
+
+        </section>
+
+
+        <!-- ENGINEERING APPROACH -->
+        <section class="section">
+
+            <p class="eyebrow">ENGINEERING APPROACH</p>
+
+            <h2>Testing the model without letting it see the future.</h2>
+
+            <p>
+                One of the main challenges was evaluating prediction ideas
+                without accidentally using information that would not have
+                been available when a historical bid occurred.
+            </p>
+
+            <p>
+                I implemented walk-forward backtesting so that a historical
+                project is treated as if its result has not happened yet.
+                The model uses only earlier observations to generate its
+                estimate. The actual result is then revealed and compared
+                against the prediction.
+            </p>
+
+            <div class="project-columns">
+
+                <div>
+                    <strong>Implemented</strong>
+
+                    <ul>
+                        <li>Historical bid data organization</li>
+                        <li>Walk-forward backtesting</li>
+                        <li>Project-size weighting</li>
+                        <li>Bidder-specific historical weighting</li>
+                        <li>Competitive-floor modeling</li>
+                        <li>Model diagnostics</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <strong>Currently developing</strong>
+
+                    <ul>
+                        <li>Live pre-bid prediction workflow</li>
+                        <li>Real-world prediction validation</li>
+                        <li>Additional model refinement</li>
+                        <li>Expanded historical dataset</li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MODEL V4 -->
+        <section class="section">
+
+            <p class="eyebrow">CURRENT MODEL ITERATION</p>
+
+            <h2>Model V4 — Competitive-floor backtesting</h2>
+
+            <p>
+                Model V4 is the current experimental iteration of the
+                prediction engine. It combines historical competitive-floor
+                behavior, project-size weighting, and available
+                contractor-specific history when generating an estimate.
+            </p>
+
+            <p>
+                The diagnostic interface exposes the inputs behind each
+                historical prediction, including contractor history,
+                weighting, competitive-floor behavior, the resulting
+                prediction, and the error after the actual result is revealed.
+            </p>
+
+            <div class="case-study-image">
+                <img
+                    src="../assets/images/bid-intelligence/model-v4.png"
+                    alt="Bid Intelligence Model V4 prediction diagnostics"
+                >
+            </div>
+
+            <div class="engineering-challenge">
+
+                <span>PRELIMINARY RESULTS</span>
+
+                <p>
+                    The values shown above are experimental backtesting
+                    results, not validated production accuracy. The current
+                    historical dataset is limited, and some predictions still
+                    produce substantial error.
+                </p>
+
+                <p>
+                    Rather than hiding those misses, the diagnostics are used
+                    to identify where the current model breaks down and what
+                    should be improved in the next iteration.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- WHAT I LEARNED -->
+        <section class="section">
+
+            <p class="eyebrow">ENGINEERING TAKEAWAYS</p>
+
+            <h2>What I am learning from the project</h2>
+
+            <p>
+                Bid Intelligence has required more than building an interface.
+                It has pushed me to think about how data should be structured,
+                how historical tests can accidentally become misleading, and
+                how a model should expose its reasoning and limitations.
+            </p>
+
+            <p>
+                The biggest lesson so far has been that improving a prediction
+                model requires measuring where it fails rather than simply
+                producing a prediction. The backtesting and diagnostic tools
+                allow each model iteration to be evaluated before using the
+                same approach on future bid opportunities.
+            </p>
+
+        </section>
+
+
+        <!-- NEXT STEPS -->
+        <section class="section">
+
+            <p class="eyebrow">NEXT STEPS</p>
+
+            <h2>Moving from historical testing to live validation.</h2>
+
+            <p>
+                The next phase is to record predictions before upcoming bid
+                results are known and compare those saved predictions against
+                the actual results afterward.
+            </p>
+
+            <p>
+                As additional bids become available, the historical dataset
+                can grow and provide more evidence for evaluating whether the
+                current modeling approach improves.
+            </p>
+
+            <a class="button primary-button" href="../index.html#portfolio">
+                Back to portfolio
+            </a>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

@@ -629,3 +629,343 @@ footer p { margin: 4px 0; }
 .gallery-grid img:hover{
     transform:scale(1.03);
 }
+/* ========================================
+   BID INTELLIGENCE FEATURED PROJECT
+======================================== */
+
+.bid-intelligence-preview {
+    width: 100%;
+    min-height: 420px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 24px;
+    text-align: center;
+    padding: 40px;
+    background:
+        radial-gradient(
+            circle at 50% 20%,
+            rgba(0, 212, 255, 0.18),
+            transparent 45%
+        ),
+        #07101f;
+}
+
+.preview-badge {
+    width: 90px;
+    height: 90px;
+    border-radius: 22px;
+    display: grid;
+    place-items: center;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    border: 1px solid rgba(0, 212, 255, 0.45);
+    background: rgba(0, 212, 255, 0.08);
+}
+
+.preview-text {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.preview-text span {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    color: #65e6ff;
+}
+
+.preview-text strong {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(1.8rem, 4vw, 3rem);
+}
+
+.preview-text small {
+    opacity: 0.65;
+}
+/* ========================================
+   BID INTELLIGENCE CASE STUDY
+======================================== */
+
+.project-case-hero {
+    padding-top: 150px;
+}
+
+.project-case-hero h1 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(3rem, 8vw, 6rem);
+    margin: 12px 0 24px;
+}
+
+.case-study-image {
+    margin-top: 36px;
+    margin-bottom: 36px;
+    overflow: hidden;
+    border-radius: 18px;
+    border: 1px solid rgba(101, 230, 255, 0.18);
+    background: #07101f;
+}
+
+.case-study-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.project-case-hero .project-topline {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.project-case-hero .project-topline span {
+    padding: 8px 14px;
+    border: 1px solid rgba(101, 230, 255, 0.22);
+    border-radius: 999px;
+}
+/* ========================================
+   BID INTELLIGENCE CASE STUDY SPACING
+======================================== */
+
+.bid-case-study .section {
+    min-height: auto;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.bid-case-study .project-case-hero {
+    padding-top: 150px;
+    padding-bottom: 90px;
+}
+
+.bid-case-study .section + .section {
+    margin-top: 0;
+}
+
+.bid-case-study .case-study-image {
+    margin-top: 32px;
+    margin-bottom: 20px;
+}
+/* ========================================
+   BID INTELLIGENCE HOMEPAGE PREVIEW
+======================================== */
+
+.bid-project-image {
+    position: relative;
+    overflow: hidden;
+    background: #07101f;
+}
+
+.bid-dashboard-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: left top;
+    display: block;
+    transition:
+        transform 0.45s ease,
+        opacity 0.45s ease;
+}
+
+.bid-project-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(
+            to top,
+            rgba(4, 11, 25, 0.96) 0%,
+            rgba(4, 11, 25, 0.35) 48%,
+            rgba(4, 11, 25, 0.05) 100%
+        );
+    pointer-events: none;
+}
+
+.bid-image-overlay {
+    position: absolute;
+    z-index: 2;
+    left: 32px;
+    right: 32px;
+    bottom: 30px;
+
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.bid-image-badge {
+    width: 54px;
+    height: 54px;
+    flex-shrink: 0;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 14px;
+    border: 1px solid rgba(101, 230, 255, 0.45);
+
+    background: rgba(4, 20, 36, 0.82);
+    backdrop-filter: blur(10px);
+
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 700;
+    font-size: 1.15rem;
+}
+
+.bid-image-overlay div:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.bid-image-overlay span {
+    color: #65e6ff;
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+}
+
+.bid-image-overlay strong {
+    color: white;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 1.25rem;
+}
+
+.featured-project:hover .bid-dashboard-photo {
+    transform: scale(1.025);
+}
+/* ========================================
+   BID INTELLIGENCE FEATURED THUMBNAIL
+======================================== */
+
+.bid-project-image {
+    position: relative;
+    overflow: hidden;
+    min-height: 500px;
+    background: #07101f;
+}
+
+/* Actual dashboard screenshot */
+.bid-dashboard-photo {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: left top;
+
+    display: block;
+
+    transition: transform 0.45s ease, filter 0.45s ease;
+}
+
+/* Gradient over screenshot for readability */
+.bid-project-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+
+    background: linear-gradient(
+        180deg,
+        rgba(4, 10, 24, 0.02) 25%,
+        rgba(4, 10, 24, 0.12) 50%,
+        rgba(4, 10, 24, 0.88) 100%
+    );
+
+    pointer-events: none;
+}
+
+/* Small project label */
+.bid-preview-label {
+    position: absolute;
+    z-index: 2;
+
+    left: 28px;
+    bottom: 28px;
+
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+/* BI square */
+.bid-preview-icon {
+    width: 54px;
+    height: 54px;
+
+    display: grid;
+    place-items: center;
+
+    flex-shrink: 0;
+
+    border-radius: 15px;
+
+    background: rgba(5, 27, 48, 0.9);
+    border: 1px solid rgba(64, 215, 255, 0.55);
+
+    color: #ffffff;
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+
+    backdrop-filter: blur(10px);
+}
+
+/* Text next to BI square */
+.bid-preview-label > div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.bid-preview-eyebrow {
+    color: #5edcff;
+
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+}
+
+.bid-preview-label strong {
+    color: #ffffff;
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+/* Subtle interaction */
+.featured-project:hover .bid-dashboard-photo {
+    transform: scale(1.025);
+    filter: brightness(1.05);
+}
+
+/* Mobile */
+@media (max-width: 800px) {
+    .bid-project-image {
+        min-height: 360px;
+    }
+
+    .bid-preview-label {
+        left: 20px;
+        bottom: 20px;
+    }
+
+    .bid-preview-icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    .bid-preview-label strong {
+        font-size: 1.05rem;
+    }
+}
